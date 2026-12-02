@@ -120,3 +120,68 @@ The app needs an activation code to unlock its features. Ask the distributor for
 - 激活需要联网校验
 
 </details>
+
+---
+
+<details>
+<summary>Deutsch (zum Aufklappen)</summary>
+
+# Rights Guard
+
+Eine diskrete App zur Beweiserfassung für Android — Foto, Video und Audio mit automatischem Zeit- und Standort-Wasserzeichen, im Vordergrund, im Hintergrund oder bei ausgeschaltetem Bildschirm.
+
+## ⬇️ Download
+
+**[RightsGuard.apk herunterladen](https://github.com/cls518cs/rightsguard/releases/latest/download/RightsGuard.apk)**
+
+| | |
+|---|---|
+| Version | 2.1.0 |
+| Größe | ca. 20 MB |
+| System | Android 7.0 (API 24) oder neuer |
+| Sprachen | 10 (folgt automatisch der Systemsprache) |
+
+## Aufnahmemodi
+
+| Modus | Funktion |
+|---|---|
+| **Foto-Beweis** | Foto mit Zeit- und Standort-Wasserzeichen aufnehmen |
+| **Video-Beweis** | Video aufnehmen; Front- und Rückkamera können gleichzeitig laufen |
+| **Audio-Beweis** | Audio aufnehmen |
+| **Ein-Tipp-Beweis** | Foto + Video + Audio mit einem einzigen Tipp starten |
+| **Hintergrund-Beweis** | Aufnahme läuft weiter, während die App im Hintergrund ist |
+| **Bildschirm-aus-Beweis** | Der Bildschirm bleibt schwarz, die Aufnahme läuft weiter |
+
+## Highlights
+
+- **Dual-Kamera-Aufnahme** — Front- und Rückkamera nehmen gleichzeitig auf, volle 360°-Abdeckung
+- **Wasserzeichen** — Zeit und Standort werden automatisch in jedes Foto und Video eingebrannt
+- **Mehrere Auslöser** — Aufnahme über schwebende Schaltfläche, Benachrichtigungsleiste oder Startbildschirm-Widget starten
+- **Eigene Symbole** — Symbole für beliebige Funktionskombinationen auf dem Startbildschirm anlegen; Symbole können getarnt werden
+- **Gesten-Passwort** — App mit einem Gestenmuster schützen, damit andere sie nicht öffnen können
+- **Medien ausblenden** — Aufgenommene Dateien vor der Galerie und anderen Apps verbergen
+- **Beweisverwaltung** — Alle Beweisdateien an einem Ort ansehen und prüfen
+- **10 Sprachen** — Vereinfachtes Chinesisch, Traditionelles Chinesisch, Englisch, Japanisch, Koreanisch, Spanisch, Französisch, Deutsch, Russisch, Portugiesisch; folgt automatisch der Systemsprache
+
+## Einstellungen
+
+Medien ausblenden · Vibration · Aufnahme per Berührung · Ausstieg aus dem Bildschirm-aus-Modus · Sensibler Modus · Video automatisch abspielen · Audio automatisch abspielen · Automatisch in der Galerie speichern · Sprache
+
+## Installation
+
+1. Öffne den Download-Link auf deinem **Android**-Telefon.
+2. Erlaube deinem Browser auf Nachfrage „Unbekannte Apps installieren“.
+3. Öffne die heruntergeladene APK und tippe auf **Installieren**.
+4. Wenn Google Play Protect warnt, tippe auf **Trotzdem installieren**.
+
+## Aktivierung
+
+Die App benötigt einen Aktivierungscode, um die Funktionen freizuschalten. Den Code erhältst du beim Verkäufer.
+
+## Hinweise
+
+- **Nur Android** — iOS wird nicht unterstützt.
+- Kamera-, Mikrofon- und Speicherberechtigungen sind für die Aufnahme erforderlich.
+- Die Aktivierung erfordert eine Internetverbindung zum Lizenzserver.
+
+</details>
